@@ -52,7 +52,11 @@ python library_management.py
 
 ## 💻 Sample Output
 
-<img width="491" height="281" alt="Screenshot 2026-08-01 090224" src="https://github.com/user-attachments/assets/7ea0becf-92bc-4cea-b407-720669b2ddc3" />
+<img width="493" height="239" alt="Screenshot 2026-08-01 090116" src="https://github.com/user-attachments/assets/c2dbec82-59e9-4eec-84a2-e2f563501058" />
+
+<img width="501" height="275" alt="Screenshot 2026-08-01 090203" src="https://github.com/user-attachments/assets/95b337d7-7273-4862-a4f6-64d0c2df6d1d" />
+
+<img width="491" height="281" alt="Screenshot 2026-08-01 090224" src="https://github.com/user-attachments/assets/821ed077-8241-4906-9670-95da451460bc" />
 
 
 ## 📋 Available Operations
